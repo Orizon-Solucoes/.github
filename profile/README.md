@@ -1,26 +1,28 @@
-
 # ORIZON SOLUÇÕES
 
 ### Tecnologia, conectividade e inovação.
 
-Desenvolvimento de soluções digitais, suporte técnico e infraestrutura de TI para empresas.
+A **Orizon Soluções** desenvolve sistemas e websites e oferece soluções em suporte técnico e infraestrutura de TI para empresas.
 
 ---
 
-## O que fazemos
-
-- **Desenvolvimento:** websites, sistemas e aplicações personalizadas.
-- **Suporte técnico:** manutenção e configuração de equipamentos.
-- **Redes e infraestrutura:** implantação e manutenção de redes.
-- **Segurança eletrônica:** instalação e manutenção de CFTV.
-- **Automação:** soluções para otimizar processos empresariais.
-
 ## Projetos
 
-- [Seice Manager](https://github.com/Orizon-Solucoes/seice-manager) — Gestão de equipamentos de TI.
-- [Gerador de Código de Barras](https://github.com/Orizon-Solucoes/gerador-codigo-barras) — Geração e impressão de etiquetas.
-- [Gestão Oliveira](https://github.com/Orizon-Solucoes/gestao-oliveira) — Sistema de gestão comercial.
-- [Website Orizon](https://github.com/Orizon-Solucoes/orizon-website) — Website institucional.
+| Projeto | Descrição |
+| --- | --- |
+| [SEICE Manager](https://github.com/Orizon-Solucoes/seice-manager) | Gestão de equipamentos de TI, inventário e manutenções. |
+| [Orizon Finance](https://github.com/Orizon-Solucoes/orizon-finance) | Gestão financeira pessoal e planejamento mensal. |
+| [Orizon Website](https://github.com/Orizon-Solucoes/orizon-website) | Website institucional da Orizon Soluções. |
+| [Gestão Oliveira](https://github.com/Orizon-Solucoes/gestao-oliveira) | Sistema desktop para vendas, estoque e caixa. |
+| [Gerador de Código de Barras](https://github.com/Orizon-Solucoes/gerador-codigo-barras) | Cadastro de produtos e impressão de etiquetas Code 128. |
+
+## Atuação
+
+- Desenvolvimento de sistemas e aplicações.
+- Criação e manutenção de websites.
+- Suporte técnico e manutenção de equipamentos.
+- Redes e infraestrutura de TI.
+- Soluções de tecnologia para otimização de processos.
 
 ---
 
